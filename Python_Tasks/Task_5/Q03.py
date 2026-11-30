@@ -2,7 +2,6 @@
 # Q3. Mutate String
 # HackerRank:
 # https://www.hackerrank.com/challenges/python-mutate-string/problem
-
 def mutate_string(string, position, character):
     s_new = list(string)
     s_new[position] = character
